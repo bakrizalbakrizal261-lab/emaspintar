@@ -1,0 +1,10 @@
+{
+  "name": "EmasPintar Lela",
+  "short_name": "EmasPintar",
+  "description": "Tracker Harga Emas Antam By L.Husna dengan AI",
+  "display": "standalone",
+  "start_url": "./",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "requestFramePermissions": []
+}
